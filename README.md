@@ -6,10 +6,24 @@ Intended for use with cover entities such as garage doors, that should really re
 
 ## Install
 
+### HACS (recommended)
+
+1. Open **HACS** in Home Assistant.
+2. Open the **⋮** menu → **Custom repositories**.
+3. Add `https://github.com/loopj/ha-cover-confirm-card-feature` with category **Dashboard**.
+4. Find **Cover Confirm Card Feature** in HACS, install it, and reload when prompted.
+
+Or use this one-click link:
+
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=loopj&repository=ha-cover-confirm-card-feature&category=plugin)
+
+### Manual Installation
+
 1. Copy `cover-confirm-card-feature.js` to `config/www/` in your Home Assistant config.
 2. Add it as a dashboard resource (Settings → Dashboards → ⋮ → Resources):
    - URL: `/local/cover-confirm-card-feature.js`
    - Type: JavaScript module
+3. Refresh your browser (hard reload to clear the cache).
 
 ## Usage
 
